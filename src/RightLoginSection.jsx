@@ -1,15 +1,12 @@
 
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 
 const RightLoginSection = () => {
-    const [username, setUsername] = useState('');
-    const [password, setPassword] = useState('');
-
-    const isFormValid = username.trim().length > 0 && password.trim().length > 0;
-
+   
     const handleSubmit = (e) => {
         e.preventDefault();
+        
     };
 
     return (
@@ -50,7 +47,7 @@ const RightLoginSection = () => {
                 </div>
 
 
-                <form className="w-full flex flex-col gap-2.5">
+                <form onSubmit={handleSubmit} className="w-full flex flex-col gap-2.5">
                     <input
                         type="text"
                         placeholder="Phone number, username, or email"
